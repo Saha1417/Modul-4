@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        background: white;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    a{
+        color: inherit;
+        display: flex;
+        text-decoration: none;
+    }
+    nav{
+       background: white;
+       color: black;
+       font-weight: bold;
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+       text-align: center;
+       padding:10px;
+    }
+    nav ul{
+        list-style: none;
+        display: flex;
+        gap:40px;
+    }
+    h1{
+        font-size: 25px;
+        margin-left: 8%;
+    }
+    p{
+        font-size: 16px;
+        font-weight: bold;
+        color: gray;
+        margin-top: 2%;
+        line-height: 20px;
+    }
+    h2{
+        font-size: 50px;
+        margin-top: 1%;
+        color:rgb(3, 3, 151);
+    }
+    h4{
+        font-size: 22px;
+        margin-top: 2%;
+        color: rgb(13, 166, 226);
+    }
+    button{
+        height: 40px;
+        width: 13%;
+        font-weight:bold;
+        color: rgb(78, 15, 252);
+        border-radius: 5px;
+        border: 2px solid rgb(78, 15, 252);
+        gap: 5px;
+        margin-right: 2%;
+        margin-top:2% ;
+        text-align: center;
+    }
+    button:hover{
+      background: rgb(78, 15, 252);
+      color: white;
+      cursor:pointer;
+      
+    }
+    .cricle{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 90%;
+    }
+    .round{
+        height: 250px;
+        width: 250px;
+        border-radius: 50%;
+        background: blueviolet;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-left: 25%;
+        position: relative;
+        top: -40px;
+        gap: 20px;
+    }
+    /* .sp{
+        display: flex;
+        gap: px;
+    } */
+    .sp span{
+        writing-mode: vertical-rl;
+        transform:rotate(180deg);
+        background: black;
+        color: blueviolet;
+        font-size: 20px;
+        font-weight: bold;
+        padding: 6px 3px;
+            /* margin-right: 40%; */
+        text-align: center;
+        margin-left: 0px;
+        width: auto;
+        height: auto;
+
+    }
+    .sp {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-left: 80px;
+}
+
+
+    .Home {
+        display: grid;
+        grid-template-columns: repeat(2.1fr);
+    
+            gap: 0px;
+    padding: 5% 10%;
+    margin-top: 3%;
+    background: #f4f7f6;
+    }
+    .one{
+        height: 100px;
+        width: 90%;
+    }
+    .sp on{
+        display: flex;
+        gap: 0px;
+    }
+</style>
+<body>
+    <div class="main">
+        <div class="header">
+            <nav>
+                <h1>Portfolio</h1>
+                <ul>
+                    <li><a href="#Home">Home</a></li>
+                    <li><a href="#About">About</a></li>
+                    <li><a href="#Skill">Skill</a></li>
+                    <li><a href="#Projects">Projects</a></li>
+                    <li><a href="#Contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+   
+
+            <section class="Home">
+             <div class="one">
+                <p>Hi, I'm</p>
+                <h2>John Deo</h2>
+                <h4>Full Stack Developer & Designer</h4>
+                <p>I Creat beautifull, functionl,and user-centered digital<br>experiences.</p>
+
+                <button >Get in Touch</button>
+                <button >View My Work</button>
+             </div>
+
+             <div class="one">
+                <div class="cricle">
+                    <div class="round">
+                        <div class="sp">
+                            <span class="on">NO GLPH</span>
+                            <span class="on">NO GLPH</span>
+                        </div>
+                    </div>
+                </div>
+             </div>
+            </section>
+
+    </div>
+</body>
+</html>
