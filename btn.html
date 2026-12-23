@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background:white;
+        height: 650px;
+        width: 100%;
+    }
+    .main{
+        text-align: center;
+        height: 600px;
+        width: 80%;
+        background: rgb(216, 254, 255);
+        margin-left: 10%;
+        border-radius: 20px;
+    }
+    p{
+        display:none;
+        color: gray;
+        font-size: 13px;
+        font-weight: bold;
+    }
+    input:checked~p{
+        display: block;
+    }
+    input{
+        margin-left: 80%;
+        margin-bottom: 10px;
+    }
+    button{
+        height: 80px;
+        width: 70%;
+        border-color: rgb(234, 235, 240);
+        border-radius: 15px;
+        background:white;
+        font-size: 15px;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+    button:hover{
+        border-color: blue;
+    }
+    span{
+        margin-right:300px;
+        padding: 1%;
+    }
+    h5{
+        color: gray;
+        font-size: 15px;
+    }
+    h1{
+        font-size: 40px;
+        font-weight: bold;
+    }
+</style>
+<body>
+    <div class="main">
+        <h1>Frequently Asked Question</h1>
+        <h5>Quick answer to help you modt out of IELTS Revise.</h5>
+
+        <div class="box">
+            <button><span>What payment methods do you accept</span></button><br>
+            <button><span>can i change my plan latter?      </span><input type="checkbox">
+            <p>Yes, you can upgrade or downgrade your at any time. Changed take immediately</p></button><br>
+            <button><span> there a refund policy?</span></button><br>
+            <button><span>is it possible to modify my subscription later?</span></button><br>
+            <button> <span>What are the option for changing my IELTS test data?</span></button>
+        </div>
+    </div>
+</body>
+</html>
